@@ -1,6 +1,12 @@
 # CineGraph
 
-<img width="971" height="751" alt="image" src="https://github.com/user-attachments/assets/44dca712-90a2-42b8-a472-fe5c1caa20ad" />
+
+
+https://github.com/user-attachments/assets/99e9489b-b409-4191-8e9c-76ff289d5bc8
+
+
+
+
 
 A pure-Python implementation of the "Movie Recommender Using a Knowledge
 Graph" tutorial (Neo4j + FastAPI + Streamlit), with **Neo4j replaced by an
