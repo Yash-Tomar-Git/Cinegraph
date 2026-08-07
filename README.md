@@ -2,7 +2,7 @@
 
 <img width="971" height="751" alt="image" src="https://github.com/user-attachments/assets/44dca712-90a2-42b8-a472-fe5c1caa20ad" />
 
-A pure-Python re-implementation of the "Movie Recommender Using a Knowledge
+A pure-Python implementation of the "Movie Recommender Using a Knowledge
 Graph" tutorial (Neo4j + FastAPI + Streamlit), with **Neo4j replaced by an
 in-memory NetworkX graph** — no external database, no cloud signup, no
 credentials to manage. Same graph schema, same scoring logic, same API
