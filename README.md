@@ -1,5 +1,7 @@
 # CineGraph
 
+<img width="971" height="751" alt="image" src="https://github.com/user-attachments/assets/44dca712-90a2-42b8-a472-fe5c1caa20ad" />
+
 A pure-Python re-implementation of the "Movie Recommender Using a Knowledge
 Graph" tutorial (Neo4j + FastAPI + Streamlit), with **Neo4j replaced by an
 in-memory NetworkX graph** — no external database, no cloud signup, no
@@ -29,7 +31,7 @@ director, +1 per shared production company, summed into a combined score.
 
 ## Files
 
-- `data.py` — the movie dataset (24 films, deliberately overlapping directors/genres/companies)
+- `data.py` — the movie dataset
 - `kg_builder.py` — builds the graph with NetworkX; also exports the standalone HTML viewer
 - `recommender.py` — `CineGraphEngine`: graph traversal replacing the Cypher queries
 - `main.py` — FastAPI backend (same endpoint shape as the original tutorial, plus `/graph`)
