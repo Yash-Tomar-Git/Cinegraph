@@ -9,7 +9,7 @@ https://github.com/user-attachments/assets/99e9489b-b409-4191-8e9c-76ff289d5bc8
 
 
 A pure-Python implementation of the "Movie Recommender Using a Knowledge
-Graph" tutorial (Neo4j + FastAPI + Streamlit), with **Neo4j replaced by an
+Graph" tutorial (FastAPI + Streamlit), with **Neo4j replaced by an
 in-memory NetworkX graph** — no external database, no cloud signup, no
 credentials to manage.
 
